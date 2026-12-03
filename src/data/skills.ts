@@ -1,50 +1,7 @@
-export interface SkillCategory {
-  name: string;
-  items: string[];
-}
-
-export const skillCategories: SkillCategory[] = [
-  {
-    name: "Languages",
-    items: ["Python", "Java", "JavaScript", "TypeScript", "SQL", "C", "C++", "R"],
-  },
-  {
-    name: "Frontend",
-    items: ["React", "Next.js", "HTML", "CSS", "Tailwind CSS", "Jinja2"],
-  },
-  {
-    name: "Backend",
-    items: ["FastAPI", "Node.js", "REST APIs", "SQLAlchemy"],
-  },
-  {
-    name: "Databases",
-    items: ["SQLite", "PostgreSQL", "pgvector"],
-  },
-  {
-    name: "Testing / Developer Tooling",
-    items: [
-      "JUnit",
-      "Maven",
-      "Playwright",
-      "JaCoCo",
-      "GitHub Actions",
-      "Checkstyle",
-      "Spoon",
-      "MCP",
-    ],
-  },
-  {
-    name: "Cloud / Infrastructure",
-    items: ["AWS", "Docker", "Linux", "Git", "CI/CD", "Kafka"],
-  },
-  {
-    name: "AI / Applied AI",
-    items: [
-      "LLM API integration",
-      "RAG",
-      "Together.ai",
-      "Prompt engineering",
-      "AI-assisted software development",
-    ],
-  },
+export const skillCategories = [
+  { name: "Languages", items: ["Python", "Java", "SQL", "JavaScript", "TypeScript", "C/C++"] },
+  { name: "Development", items: ["FastAPI", "Flask", "React", "Node.js", "Express", "JDBC", "SQLAlchemy", "REST APIs"] },
+  { name: "Data & AI", items: ["PostgreSQL", "MySQL", "MongoDB", "pgvector", "RAG", "MCP", "LLM APIs"] },
+  { name: "Testing", items: ["Playwright", "Selenium", "Cypress", "JUnit", "Mockito", "Pytest", "TestNG", "Postman", "REST Assured", "Cucumber"] },
+  { name: "DevOps", items: ["AWS", "Linux", "Git", "Docker", "Maven", "Jenkins", "GitHub Actions", "GitLab CI/CD"] },
 ];

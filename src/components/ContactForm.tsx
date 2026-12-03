@@ -45,18 +45,15 @@ export default function ContactForm() {
     } catch {
       setStatus({
         type: "error",
-        message: "Failed to send message. Please try again later or email me directly on LinkedIn.",
+        message: "Failed to send message. Please try again later or message me on LinkedIn.",
       });
     } finally {
       setIsSubmitting(false);
     }
   };
 
-  const inputClassName =
-    "w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-lg text-gray-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500";
-
   return (
-    <form onSubmit={handleSubmit} className="bg-white rounded-2xl p-6 sm:p-8 shadow-lg border border-gray-100 space-y-5">
+    <form onSubmit={handleSubmit} className="space-y-4">
       <div>
         <label htmlFor="name" className="block text-sm font-medium text-gray-700 mb-2">
           Name
@@ -67,7 +64,7 @@ export default function ContactForm() {
           name="name"
           value={formData.name}
           onChange={handleChange}
-          className={inputClassName}
+          className="contact-field"
           autoComplete="name"
           required
         />
@@ -82,7 +79,7 @@ export default function ContactForm() {
           name="email"
           value={formData.email}
           onChange={handleChange}
-          className={inputClassName}
+          className="contact-field"
           autoComplete="email"
           required
         />
@@ -97,7 +94,7 @@ export default function ContactForm() {
           value={formData.message}
           onChange={handleChange}
           rows={5}
-          className={inputClassName}
+          className="contact-field"
           required
         />
       </div>
@@ -120,7 +117,7 @@ export default function ContactForm() {
       <button
         type="submit"
         disabled={isSubmitting}
-        className="w-full bg-gradient-to-r from-blue-500 to-indigo-500 hover:from-blue-600 hover:to-indigo-600 disabled:opacity-60 disabled:cursor-not-allowed text-white font-medium py-3 px-6 rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 transition-colors"
+        className="ink-button disabled:opacity-60 disabled:cursor-not-allowed"
       >
         {isSubmitting ? "Sending..." : "Send Message"}
       </button>

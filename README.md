@@ -30,59 +30,15 @@ The portfolio serves as a central hub for my technical work, highlighting real p
 
 ## Featured Projects
 
-### AI Oral Exam Grader
+### BlueVox / AI Oral Exam Grader
 
-Senior Capstone project that automates oral exam grading using Large Language Models.
+DePaul senior capstone prototype. Instructors review and publish exams, and enrolled students submit written answers for rubric-based grading and feedback. Jericho served as Lead Developer and led the teacher dashboard. The application uses Python, FastAPI, Jinja2, JavaScript, SQLAlchemy, SQLite, Pydantic, Together.ai, and bcrypt.
 
-**Highlights**
+### Enterprise Knowledge Management Platform
 
-- Designed and implemented the teacher dashboard
-- SPA-style navigation
-- Login and signup interfaces
-- Role selection workflow
-- Student management interface
-- Exams, Analytics, Settings, and Notifications pages
-- Quick Actions panel
-- Responsive sidebar
-- Exam management features
-- UI improvements and debugging
-- Backend API testing
-- LLM integration using Together.ai
+A React, TypeScript, and FastAPI application for asking questions about uploaded PDF, DOCX, and TXT documents. Background jobs ingest and index passages in PostgreSQL. The retrieval service uses pgvector cosine similarity with HNSW indexing and returns structured source citations or an insufficient-evidence response.
 
-**Technologies**
-
-- Python
-- FastAPI
-- PostgreSQL
-- SQLAlchemy
-- Pydantic
-- Jinja2
-- Together.ai
-
----
-
-### Enterprise Knowledge Platform
-
-Enterprise Retrieval-Augmented Generation (RAG) platform for answering questions using company documentation.
-
-**Highlights**
-
-- Document ingestion pipeline
-- Embedding generation
-- Vector search
-- Retrieval-Augmented Generation
-- Authentication and authorization
-- REST API backend
-- Dockerized architecture
-
-**Technologies**
-
-- FastAPI
-- PostgreSQL
-- pgvector
-- Docker
-- LangChain
-- REST APIs
+The reviewed version passed 100 backend and 53 frontend tests, excluding Playwright. The portfolio case study covers architecture, provider choices, testing scope, and screenshots of the offline interface.
 
 ---
 

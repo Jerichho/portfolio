@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { featuredProjects } from "@/data/projects";
 import { getSiteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -15,5 +16,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 1,
     },
+    ...featuredProjects.map(({ slug }) => ({ url: new URL(`/projects/${slug}`, siteUrl).href })),
   ];
 }
