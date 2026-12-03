@@ -17,7 +17,7 @@ export function generateStaticParams() {
 
 export function generateMetadata({ params }: PageProps): Metadata {
   const project = getProject(params.slug);
-  const title = `${project.title} | Jericho Guiang`;
+  const title = `${project.title} | Jericho Christopher Guiang`;
   const url = getSiteUrl();
   const canonical = url ? new URL(`/projects/${project.slug}`, url) : undefined;
   return {

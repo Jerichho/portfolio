@@ -1,4 +1,4 @@
-# Jericho Guiang Portfolio
+# Jericho Christopher Guiang Portfolio
 
 A modern software engineering portfolio built with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS** to showcase projects across backend development, AI-powered applications, software testing, distributed systems, and full-stack web development.
 

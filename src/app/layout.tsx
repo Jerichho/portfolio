@@ -8,10 +8,10 @@ const inter = Inter({ subsets: ["latin"] });
 
 const siteUrl = getSiteUrl();
 const siteDescription =
-  "Portfolio of Jericho Guiang, a Quality Engineer at Cognizant with experience in test automation, API validation, and full-stack AI projects.";
+  "Portfolio of Jericho Christopher Guiang, a Quality Engineer at Cognizant with experience in test automation, API validation, and full-stack AI projects.";
 
 export const metadata: Metadata = {
-  title: "Jericho Guiang | Quality Engineer",
+  title: "Jericho Christopher Guiang | Quality Engineer",
   description: siteDescription,
   ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   icons: {
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
     apple: "/favicon.svg",
   },
   openGraph: {
-    title: "Jericho Guiang | Quality Engineer",
+    title: "Jericho Christopher Guiang | Quality Engineer",
     description: siteDescription,
     type: "website",
     ...(siteUrl ? { url: siteUrl } : {}),
   },
   twitter: {
     card: "summary",
-    title: "Jericho Guiang | Quality Engineer",
+    title: "Jericho Christopher Guiang | Quality Engineer",
     description: siteDescription,
   },
   ...(siteUrl
@@ -58,7 +58,7 @@ export default function RootLayout({
         </main>
         <footer className="site-footer">
           <div className="page-width py-6 text-sm">
-            <p>© {new Date().getFullYear()} Jericho Guiang</p>
+            <p>© {new Date().getFullYear()} Jericho Christopher Guiang</p>
           </div>
         </footer>
       </body>
